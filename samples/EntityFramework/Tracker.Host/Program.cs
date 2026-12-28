@@ -4,8 +4,8 @@ internal static class Program
     {
         var builder = DistributedApplication.CreateBuilder(args);
 
-        builder.AddProject<Projects.Tracker_Service>("tracker-service");
-        builder.AddProject<Projects.Tracker_Web>("tracker-web");
+        builder.AddDotnetProject("tracker-service", "../Tracker.Service/Tracker.Service.csproj");
+        builder.AddDotnetProject("tracker-web", "../Tracker.Web/Tracker.Web.csproj");
 
         builder.Build().Run();
     }
