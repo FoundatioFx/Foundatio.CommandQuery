@@ -127,6 +127,7 @@ public class LinqExpressionBuilder
             Visit(filter);
             wroteFirst = true;
         }
+
         _expression.Append(')');
     }
 

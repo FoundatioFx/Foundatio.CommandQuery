@@ -17,5 +17,5 @@ public static class UserConstants
     ///<summary>Saul Tigh</summary>
     public static readonly User SaulTigh = new() { Id = "607a27dde412d2a66dd558fb", EmailAddress = "saul.tigh@battlestar.com", DisplayName = "Saul Tigh", IsEmailAddressConfirmed = true };
     ///<summary>Number Six</summary>
-    public static readonly User NumberSix = new () { Id = "681a3a93d1137d0b9d2b22e3", EmailAddress = "six@cylon.com", DisplayName = "Number Six", IsEmailAddressConfirmed = true };
+    public static readonly User NumberSix = new() { Id = "681a3a93d1137d0b9d2b22e3", EmailAddress = "six@cylon.com", DisplayName = "Number Six", IsEmailAddressConfirmed = true };
 }

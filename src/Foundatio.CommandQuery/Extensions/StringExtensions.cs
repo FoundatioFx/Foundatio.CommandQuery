@@ -198,6 +198,7 @@ public static class StringExtensions
                         buffer[j++] = ' ';
                         atWordStart = true;
                     }
+
                     continue;
                 }
 
